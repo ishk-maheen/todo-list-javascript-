@@ -1,0 +1,117 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #eef2ff, #ddd6fe);
+    min-height: 100vh;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    color: #312e81;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* Input Field */
+#taskInput {
+    width: 350px;
+    max-width: 65%;
+    padding: 14px 16px;
+    font-size: 16px;
+    border: 2px solid #ddd6fe;
+    border-radius: 8px;
+    outline: none;
+    background-color: white;
+}
+
+#taskInput:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 8px #c7d2fe;
+}
+
+/* Add Task Button */
+button {
+    padding: 14px 20px;
+    background-color: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #4338ca;
+}
+
+/* Task List */
+#taskList {
+    list-style: none;
+    max-width: 470px;
+    margin: 30px auto;
+}
+
+/* Individual Task */
+#taskList li {
+    background-color: white;
+    color: #374151;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    overflow-wrap: anywhere;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+#taskList li:hover {
+    transform: translateY(-3px);
+}
+
+/* Delete Button */
+#taskList li button {
+    background-color: #fee2e2;
+    color: #dc2626;
+    padding: 8px 15px;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+#taskList li button:hover {
+    background-color: #dc2626;
+    color: white;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    #taskInput {
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 10px;
+    }
+
+    body > button {
+        width: 100%;
+    }
+
+    #taskList li {
+        font-size: 14px;
+    }
+}
